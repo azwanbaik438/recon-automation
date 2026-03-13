@@ -1,0 +1,22 @@
+[2026-03-13 10:53:29] [INFO] Recon automation dimulai.
+[2026-03-13 10:53:29] [INFO] Inisialisasi selesai.
+[2026-03-13 10:53:29] [INFO] Menjalankan subfinder untuk domain: juice-shop.herokuapp.com
+[2026-03-13 10:54:00] [INFO] Subfinder selesai untuk: juice-shop.herokuapp.com
+[2026-03-13 10:54:00] [WARN] Tidak ada subdomain yang ditemukan.
+[2026-03-13 10:54:00] [WARN] File output/all_subs.txt kosong. Probing dilewati.
+[2026-03-13 10:54:00] [INFO] Recon selesai.
+[2026-03-13 10:54:00] [INFO] Total subdomain unik: 0
+[2026-03-13 10:54:00] [INFO] Total live host unik: 0
+[2026-03-13 10:57:00] [INFO] Recon automation dimulai.
+[2026-03-13 10:57:00] [INFO] Inisialisasi selesai.
+[2026-03-13 10:57:00] [INFO] Menjalankan subfinder untuk domain: shop.lululemon.com
+[2026-03-13 10:57:32] [INFO] Subfinder selesai untuk: shop.lululemon.com
+fr.shop.lululemon.com
+www.shop.lululemon.com
+[2026-03-13 10:57:32] [INFO] Subdomain unik disimpan ke: output/all_subs.txt
+[2026-03-13 10:57:32] [INFO] Menjalankan httpx untuk cek host hidup.
+https://fr.shop.lululemon.com
+[2026-03-13 10:57:34] [INFO] Live hosts disimpan ke: output/live.txt
+[2026-03-13 10:57:34] [INFO] Recon selesai.
+[2026-03-13 10:57:34] [INFO] Total subdomain unik: 2
+[2026-03-13 10:57:34] [INFO] Total live host unik: 1
